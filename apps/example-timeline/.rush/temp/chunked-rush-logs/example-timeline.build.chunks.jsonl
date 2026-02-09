@@ -1,0 +1,29 @@
+{"kind":"O","text":"Invoking: vite build \n"}
+{"kind":"O","text":"\n"}
+{"kind":"O","text":"♻️  Generating routes...\n"}
+{"kind":"O","text":"✅ Processed routes in 198ms\n"}
+{"kind":"O","text":"\u001b[36mvite v4.5.13 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\n"}
+{"kind":"O","text":"transforming...\n"}
+{"kind":"O","text":"\u001b[32m✓\u001b[39m 11907 modules transformed.\n"}
+{"kind":"O","text":"\u001b[32m✓ built in 22.57s\u001b[39m\n"}
+{"kind":"E","text":"\u001b[31m\"RenderTimelineControl\" is not exported by \"../../packages/sg-gantt/dist/bundle.esm.js\", imported by \"src/App.tsx\".\u001b[39m\n"}
+{"kind":"E","text":"file: \u001b[36mC:/Users/roman/PhpstormProjects/timeline/apps/example-timeline/src/App.tsx:5:2\u001b[39m\n"}
+{"kind":"E","text":"\u001b[33m3: import { DateTime } from \"luxon\";\n"}
+{"kind":"E","text":"4: import {\n"}
+{"kind":"E","text":"5:   RenderTimelineControl,\n"}
+{"kind":"E","text":"     ^\n"}
+{"kind":"E","text":"6:   RenderTasks,\n"}
+{"kind":"E","text":"7:   useTimelineData,\n"}
+{"kind":"E","text":"\u001b[39m\n"}
+{"kind":"E","text":"\u001b[31merror during build:\n"}
+{"kind":"E","text":"RollupError: \"RenderTimelineControl\" is not exported by \"../../packages/sg-gantt/dist/bundle.esm.js\", imported by \"src/App.tsx\".\n"}
+{"kind":"E","text":"    at error (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:2287:30)\n"}
+{"kind":"E","text":"    at Module.error (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:13745:16)\n"}
+{"kind":"E","text":"    at Module.traceVariable (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:14175:29)\n"}
+{"kind":"E","text":"    at ModuleScope.findVariable (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:12615:39)\n"}
+{"kind":"E","text":"    at FunctionScope.findVariable (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:7124:38)\n"}
+{"kind":"E","text":"    at ChildScope.findVariable (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:7124:38)\n"}
+{"kind":"E","text":"    at Identifier.bind (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:8319:40)\n"}
+{"kind":"E","text":"    at CallExpression.bind (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:5888:28)\n"}
+{"kind":"E","text":"    at CallExpression.bind (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:9890:15)\n"}
+{"kind":"E","text":"    at Property.bind (file:///C:/Users/roman/PhpstormProjects/timeline/common/temp/node_modules/.pnpm/rollup@3.29.4/node_modules/rollup/dist/es/shared/node-entry.js:5892:23)\u001b[39m\n"}

@@ -1,0 +1,10 @@
+{
+  "watch": ["src"],
+  "ext": "ts",
+  "ignore": ["src/**/*.test.ts"],
+  "exec": "ts-node-dev src/index.ts",
+  "events": {
+    "restart": "kill-port 5010",
+    "crash": "kill-port 5010"
+  }
+}
